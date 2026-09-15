@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xavier University Music Series</title>
+<style>
+  :root {
+    --navy: #0c2340;
+    --gold: #ffc72c;
+    --fall-1: #d1495b;
+    --fall-2: #f2a154;
+    --spring-1: #3a7ca5;
+    --spring-2: #6a4c93;
+    --cream: #fff8ec;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    background: var(--cream);
+    color: var(--navy);
+  }
+
+  header {
+    background: linear-gradient(135deg, var(--navy) 0%, #16345c 100%);
+    color: white;
+    text-align: center;
+    padding: 56px 20px 44px;
+    border-bottom: 8px solid var(--gold);
+  }
+
+  header .kicker {
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: clamp(32px, 6vw, 54px);
+    line-height: 1.1;
+  }
+
+  header p.sub {
+    margin: 14px auto 0;
+    max-width: 560px;
+    font-size: 19px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #dce6f2;
+  }
+
+  main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px 70px;
+  }
+
+  .season {
+    margin-bottom: 50px;
+  }
+
+  .season-title {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 26px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 22px;
+  }
+
+  .season-title .bar {
+    width: 46px;
+    height: 6px;
+    border-radius: 3px;
+    flex: none;
+  }
+
+  .fall .bar { background: linear-gradient(90deg, var(--fall-1), var(--fall-2)); }
+  .spring .bar { background: linear-gradient(90deg, var(--spring-1), var(--spring-2)); }
+
+  .card {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 0;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 18px rgba(12, 35, 64, 0.12);
+    border: 1px solid rgba(12,35,64,0.06);
+  }
+
+  .date-block {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 10px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  .fall .date-block { background: linear-gradient(160deg, var(--fall-1), var(--fall-2)); }
+  .spring .date-block { background: linear-gradient(160deg, var(--spring-1), var(--spring-2)); }
+
+  .date-block .month {
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0.9;
+  }
+
+  .date-block .day {
+    font-size: 34px;
+    font-weight: bold;
+    line-height: 1.1;
+  }
+
+  .date-block .year {
+    font-size: 13px;
+    opacity: 0.85;
+  }
+
+  .details {
+    padding: 18px 22px;
+  }
+
+  .details h3 {
+    margin: 0 0 4px;
+    font-size: 22px;
+    color: var(--navy);
+  }
+
+  .tag {
+    display: inline-block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+  }
+
+  .fall .tag { background: #fdeade; color: #a5401a; }
+  .spring .tag { background: #e2edf7; color: #234f6e; }
+
+  .meta {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: #444;
+    margin: 4px 0;
+  }
+
+  .meta strong { color: var(--navy); }
+
+  .desc {
+    font-size: 15px;
+    color: #555;
+    margin-top: 8px;
+    font-style: italic;
+  }
+
+  footer {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #777;
+    padding: 20px;
+    border-top: 2px solid #eee;
+  }
+
+  @media (max-width: 520px) {
+    .card { grid-template-columns: 1fr; }
+    .date-block { flex-direction: row; gap: 10px; justify-content: center; padding: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="kicker">Xavier University</div>
+  <h1>🎵 Music Series</h1>
+  <p class="sub">Save the dates! A season of world-class piano, guitar, and jazz performances — Fall 2026 through Spring 2027.</p>
+</header>
+
+<main>
+
+  <div class="season fall">
+    <div class="season-title"><span class="bar"></span> Fall 2026</div>
+
+    <div class="card">
+      <div class="date-block"><span class="month">Sep</span><span class="day">24</span><span class="year">2026</span></div>
+      <div class="details">
+        <span class="tag">Classical Piano</span>
+        <h3>Rachel Breen</h3>
+        <p class="meta"><strong>8:00 p.m.</strong> · Gallagher Student Center Theater</p>
+        <p class="desc">American pianist praised for her "beautiful piano sound and original detail."</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="date-block"><span class="month">Oct</span><span class="day">8</span><span class="year">2026</span></div>
+      <div class="details">
+        <span class="tag">Jazz</span>
+        <h3>The Bad Plus — Farewell Tour</h3>
+        <p class="meta"><strong>8:00 p.m.</strong> · Northside Tavern</p>
+        <p class="desc">"The ultimate originals" bring spirit and creative energy to their final tour.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="date-block"><span class="month">Nov</span><span class="day">14</span><span class="year">2026</span></div>
+      <div class="details">
+        <span class="tag">Guitar</span>
+        <h3>Jason Vieaux</h3>
+        <p class="meta"><strong>2:00 p.m.</strong> · Bellarmine Chapel</p>
+        <p class="desc">GRAMMY Award-winning guitarist celebrated for virtuosity and expressive artistry.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="date-block"><span class="month">Nov</span><span class="day">23</span><span class="year">2026</span></div>
+      <div class="details">
+        <span class="tag">Classical Piano</span>
+        <h3>Michael Chertock</h3>
+        <p class="meta"><strong>8:00 p.m.</strong> · Gallagher Student Center Theater</p>
+        <p class="desc">Acclaimed pianist who has performed with leading orchestras worldwide.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="season spring">
+    <div class="season-title"><span class="bar"></span> Winter &amp; Spring 2027</div>
+
+    <div class="card">
+      <div class="date-block"><span class="month">Feb</span><span class="day">4</span><span class="year">2027</span></div>
+      <div class="details">
+        <span class="tag">Jazz</span>
+        <h3>Kurt Elling with Fred Hersch</h3>
+        <p class="meta"><strong>8:00 p.m.</strong> · Gallagher Student Center Theater</p>
+        <p class="desc">Two-time GRAMMY-winning vocalist joined by influential jazz pianist Fred Hersch.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="date-block"><span class="month">Feb</span><span class="day">13</span><span class="year">2027</span></div>
+      <div class="details">
+        <span class="tag">Classical Guitar</span>
+        <h3>Kevin Loh</h3>
+        <p class="meta"><strong>2:00 p.m.</strong> · Bellarmine Chapel</p>
+        <p class="desc">Leading classical guitarist from Singapore.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="date-block"><span class="month">Feb</span><span class="day">17</span><span class="year">2027</span></div>
+      <div class="details">
+        <span class="tag">Classical Piano</span>
+        <h3>Greg Anderson</h3>
+        <p class="meta"><strong>8:00 p.m.</strong> · Gallagher Student Center Theater</p>
+        <p class="desc">Pianist, composer, and curator dedicated to making classical music feel relevant.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="date-block"><span class="month">Apr</span><span class="day">29</span><span class="year">2027</span></div>
+      <div class="details">
+        <span class="tag">Classical Piano</span>
+        <h3>Stephen Hough</h3>
+        <p class="meta"><strong>8:00 p.m.</strong> · Gallagher Student Center Theater</p>
+        <p class="desc">Distinguished pianist, composer, and writer; MacArthur Fellow.</p>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  Xavier University Music Series &middot; Details subject to change — confirm at xavier.edu/musicseries
+</footer>
+
+</body>
+</html>
